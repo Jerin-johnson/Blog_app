@@ -1,0 +1,59 @@
+/* Full page center alignment */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f3f4f6, #e0e7ff);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Card style */
+.login-card {
+  background-color: white;
+  padding: 3rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 350px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.login-card:hover {
+  transform: translateY(-3px);
+}
+
+.login-card h2 {
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.login-card p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+/* Google button */
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 2px solid #e5e7eb;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.google-btn:hover {
+  background-color: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.google-icon {
+  margin-right: 10px;
+  font-size: 1.5rem;
+}

@@ -1,0 +1,27 @@
+/* Navbar container */
+*{
+    margin: 0;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: #1e1e1e; /* dark background */
+  padding: 10px 20px;
+  gap: 20px;
+}
+
+/* Navbar links */
+.nav-link {
+  color: #fff; /* white text */
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  background-color: #fff;
+  color: #1e1e1e;
+}
